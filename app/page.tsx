@@ -1,5 +1,5 @@
-import AltronWorkspace from "@/components/altron-workspace";
+import AltronLanding from "@/components/altron-landing";
 
 export default function Home() {
-  return <AltronWorkspace />;
+  return <AltronLanding />;
 }

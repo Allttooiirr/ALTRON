@@ -16,7 +16,7 @@ function Molecule({ scale = 1 }: { scale?: number }) {
     { p: [0.85, 0.55, 0] as [number, number, number], color: "#ff6b76", r: 0.29, label: "Hydrogen" }
   ];
   return <group scale={scale} rotation={[0.15, 0.2, 0]}>
-    {bonds.map(([a, b], i) => <Line key={i} points={[atoms[a].p, atoms[b].p]} color="#8bddeb" lineWidth={5} />);
+    {bonds.map(([a, b], i) => <Line key={i} points={[atoms[a].p, atoms[b].p]} color="#8bddeb" lineWidth={5} />)}
     {atoms.map((atom, i) => <group key={i} position={atom.p}>
       <Sphere args={[atom.r, 48, 48]}><meshStandardMaterial color={atom.color} roughness={0.22} metalness={0.18} /></Sphere>
       <mesh scale={atom.r * 1.35}><sphereGeometry args={[1, 32, 32]} /><meshBasicMaterial color={atom.color} transparent opacity={0.09} /></mesh>
